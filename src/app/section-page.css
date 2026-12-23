@@ -1,0 +1,73 @@
+.section-page,
+.not-found {
+  width: min(100%, 850px);
+  margin: 0 auto;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #d6bf7c;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: #f0d98f;
+}
+
+.section-heading {
+  margin: clamp(2rem, 6vw, 4rem) 0 2rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid rgb(227 196 119 / 23%);
+}
+
+.section-label {
+  color: #cbb779;
+  font-size: 0.9rem;
+}
+
+.section-heading h1,
+.not-found h1 {
+  margin: 0.4rem 0 0;
+  color: #fff7e8;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.5;
+}
+
+.content-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: clamp(1.2rem, 4vw, 2rem);
+  border: 1px solid rgb(227 196 119 / 23%);
+  border-radius: 16px;
+  background: #1b231e;
+}
+
+.notice-mark {
+  color: #d8bf78;
+  font-size: 1.5rem;
+}
+
+.content-notice h2 {
+  margin: 0;
+  color: #f2ead7;
+  font-size: 1.2rem;
+}
+
+.content-notice p,
+.not-found p {
+  margin: 0.45rem 0 0;
+  color: #bdbfb4;
+  line-height: 1.9;
+}
+
+.not-found {
+  padding-top: 3rem;
+}
+
+.not-found .back-link {
+  margin-top: 1.5rem;
+}

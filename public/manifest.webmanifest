@@ -1,0 +1,19 @@
+{
+  "name": "مقاليد السماوات والأرض مع حصن المؤمن",
+  "short_name": "مقاليد",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#141a17",
+  "theme_color": "#1b211d",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "768x768",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

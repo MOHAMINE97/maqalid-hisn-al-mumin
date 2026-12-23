@@ -1,0 +1,23 @@
+@if (section(); as currentSection) {
+  <article class="section-page">
+    <a class="back-link" routerLink="/">← العودة إلى الرئيسية</a>
+    <div class="section-heading">
+      <span class="section-label">من فهرس الكتاب</span>
+      <h1>{{ currentSection.title }}</h1>
+    </div>
+    <div class="content-notice" role="status">
+      <span class="notice-mark" aria-hidden="true">✦</span>
+      <div>
+        <h2>هذا الباب جاهز للتصفح</h2>
+        <p>سيُضاف نص هذه الخانة في خطوة لاحقة اعتمادًا على محتوى الكتاب.</p>
+      </div>
+    </div>
+  </article>
+} @else {
+  <section class="not-found">
+    <span class="section-label">الفهرس</span>
+    <h1>لم نعثر على هذا الباب</h1>
+    <p>اختر بابًا من الفهرس للانتقال إليه.</p>
+    <a class="back-link" routerLink="/">العودة إلى الرئيسية</a>
+  </section>
+}
